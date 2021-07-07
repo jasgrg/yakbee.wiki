@@ -9,10 +9,10 @@
 
 - Add additional signals
 
-- Add ability for user to configure inputs into signals
-    - For example, the ema signal compares the ema caculated over a short time window with the ema calculated over a longer one. Currently the length of time for these emas cannot be change through configuration but this feature would allow such changes. 
+- :white_check_mark: <s>Add ability for user to configure inputs into signals</s>
+    - <s>For example, the ema signal compares the ema caculated over a short time window with the ema calculated over a longer one. Currently the length of time for these emas cannot be change through configuration but this feature would allow such changes. </s>
 
-- Add ability to save the historical data used in a simulation run to a csv file to be used again later
+- :white_check_mark: <s>Add ability to save the historical data used in a simulation run to a csv file to be used again later</s>
 
 - Unit tests!!!
 
